@@ -1,5 +1,4 @@
 flask
 psycopg2-binary
 gunicorn
-geolocator
-sensors_plus
+
